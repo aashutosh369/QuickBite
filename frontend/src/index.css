@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+.boxContainer{
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid oklch(81.406% 0.20523 127.412 / 0.416);
+    background-color: oklch(96.672% 0.06705 122.127 / 0.232);
+}
+.inputBox{
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid oklch(81.406% 0.20523 127.412 / 0.416);
+    background-color: oklch(96.672% 0.06705 122.127 / 0.232);
+    color: oklch(76.8% 0.233 130.85);
+}
+.inputBox:focus{
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 2px solid oklch(81.406% 0.20523 127.412 / 0.727);
+    background-color: oklch(96.672% 0.06705 122.127 / 0.232);
+    outline: none;
+}
+.inputBox::placeholder{
+    color: oklch(81.406% 0.20523 127.412);
+}
+
+.iconColor{
+    color: oklch(81.406% 0.20523 127.412);
+}
+
+.mainButtonClass {
+ border: none;
+ color: #fff;
+ background-image: linear-gradient(30deg, oklch(89.7% 0.196 126.665), oklch(84.1% 0.238 128.85));
+ border-radius: 20px;
+ background-size: 100% auto;
+ font-family: inherit;
+ font-size: 17px;
+ font-weight: 600;
+ cursor: pointer;
+ /* padding: 0.6em 1.5em; */
+}
+
+.mainButtonClass:hover {
+ background-position: right center;
+ background-size: 200% auto;
+ -webkit-animation: pulse 2s infinite;
+ animation: pulse512 1.5s infinite;
+}
+
+@keyframes pulse512 {
+ 0% {
+  box-shadow: 0 0 0 0 oklch(84.1% 0.238 128.85);
+ }
+
+ 70% {
+  box-shadow: 0 0 0 10px oklch(84.1% 0.238 128.85 / 0%);
+ }
+
+ 100% {
+  box-shadow: 0 0 0 0 oklch(84.1% 0.238 128.85 / 0%);
+ }
+}
